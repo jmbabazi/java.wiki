@@ -4,14 +4,7 @@
 
 Keywords is extend
 
-`class Super {
-
- ....
-
-}`
+`class Super { .... }`
 
 `
-class Sub **extends** Super {
-......
-}
-`
+class Sub **extends** Super { ...... }`
