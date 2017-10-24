@@ -8,6 +8,8 @@ Keywords is extend
 class Super {
  ....
 }
+`
+`
 class Sub **extends** Super {
 ......
 }
