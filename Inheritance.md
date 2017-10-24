@@ -3,6 +3,7 @@
 * Class whose properties are inherited is called the superclass (base class, parent class).
 
 Keywords is extend
+
 `
 class Super {
  ....
